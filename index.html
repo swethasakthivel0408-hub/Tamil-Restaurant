@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thooral Kitchen — Home-style Tamil Nadu Dining</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">Thooral <span>Kitchen</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reserve">Reserve</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="eyebrow">Established 1988 · Ulundurpet, Tamil Nadu</p>
+      <h1>A meal served the way<br> grandmothers meant it.</h1>
+      <p class="hero-sub">Banana-leaf meals, filter coffee, and recipes that have never once seen a menu card change in three generations.</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">View the Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+    <div class="leaf-shape" aria-hidden="true"></div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="eyebrow">Our Story</p>
+        <h2>Three generations. One kitchen fire that never went out.</h2>
+        <p>Thooral Kitchen began as a single roadside stall run by Kamalam Paati in 1988, serving idli and chutney to farmers heading to the fields at dawn. Today, her grandchildren run the same kitchen — same stone grinder, same firewood stove for the sambar, same recipe notebook with turmeric stains on every page.</p>
+        <p>We don't chase trends. We serve what was served to us.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">36</span>
+          <span class="stat-label">Years in the same kitchen</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">3</span>
+          <span class="stat-label">Generations cooking</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Wood-fire cooked</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu" id="menu">
+    <p class="eyebrow center">The Menu</p>
+    <h2 class="center">Today's Kitchen Line-up</h2>
+
+    <div class="menu-grid">
+      <div class="menu-card">
+        <h3>Sappadu <span class="price">₹150</span></h3>
+        <p>Full banana-leaf meal — rice, sambar, rasam, poriyal, kootu, appalam, payasam.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Idli & Chutney <span class="price">₹40</span></h3>
+        <p>Soft-steamed idlis with coconut chutney and stone-ground molagapodi.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Dosa Varieties <span class="price">₹60</span></h3>
+        <p>Ghee roast, masala, and podi dosa, made fresh on the tawa per order.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Filter Coffee <span class="price">₹25</span></h3>
+        <p>Decoction brewed slow, served the traditional way — dabara and tumbler.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Vada Curry <span class="price">₹50</span></h3>
+        <p>Crisp lentil vadas simmered in a spiced onion-tomato curry.</p>
+      </div>
+      <div class="menu-card">
+        <h3>Payasam <span class="price">₹45</span></h3>
+        <p>Slow-cooked semiya or paruppu payasam, sweetened with jaggery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery" id="gallery">
+    <p class="eyebrow center">Inside the Kitchen</p>
+    <h2 class="center">A Glimpse of Thooral</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item g1"></div>
+      <div class="gallery-item g2"></div>
+      <div class="gallery-item g3"></div>
+      <div class="gallery-item g4"></div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials">
+    <p class="eyebrow center">What People Say</p>
+    <div class="testimonial-grid">
+      <blockquote>
+        <p>"Tastes exactly like my grandmother's cooking. I drive forty minutes just for the Sunday sappadu."</p>
+        <cite>— Priya R.</cite>
+      </blockquote>
+      <blockquote>
+        <p>"The filter coffee alone is worth the visit. Strong, frothy, no shortcuts."</p>
+        <cite>— Arun K.</cite>
+      </blockquote>
+      <blockquote>
+        <p>"A place that hasn't changed in decades — and that's exactly why we keep coming back."</p>
+        <cite>— Meena S.</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ===== RESERVE ===== -->
+  <section class="reserve" id="reserve">
+    <div class="reserve-box">
+      <h2>Reserve a Table</h2>
+      <p>Walk-ins are always welcome, but for banana-leaf group meals, we recommend booking ahead.</p>
+      <form class="reserve-form">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required>
+          <input type="tel" placeholder="Phone Number" required>
+        </div>
+        <div class="form-row">
+          <input type="date" required>
+          <select required>
+            <option value="" disabled selected>Guests</option>
+            <option>1–2 People</option>
+            <option>3–5 People</option>
+            <option>6+ People</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary full">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p class="logo">Thooral <span>Kitchen</span></p>
+        <p>No. 14, Main Bazaar Road, Ulundurpet, Tamil Nadu</p>
+      </div>
+      <div>
+        <p><strong>Hours</strong></p>
+        <p>6:30 AM – 10:30 PM · Everyday</p>
+      </div>
+      <div>
+        <p><strong>Contact</strong></p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2026 Thooral Kitchen. Cooked with fire, served with love.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
